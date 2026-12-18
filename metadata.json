@@ -1,0 +1,6 @@
+{
+  "name": "CallLedger",
+  "description": "Privacy-first call log ledger and local CSV exporter with zero-permission Storage Access Framework saving, smart CSV import, and quick dial tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

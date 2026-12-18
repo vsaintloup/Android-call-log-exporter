@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">CallLedger</string>
+    <string name="nav_logs">Call Logs</string>
+    <string name="nav_export">Export CSV</string>
+    <string name="nav_saved">Saved Files</string>
+    <string name="action_log_call">Log Call</string>
+    <string name="action_import_csv">Import CSV</string>
+    <string name="action_quick_dial">Quick Dial</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_save_to_device">Save CSV to Device Folder</string>
+    <string name="action_save_to_vault">Save to Local Vault</string>
+    <string name="empty_calls_title">Your local call ledger is empty</string>
+    <string name="empty_calls_subtitle">Log calls manually, launch Quick Dial to time outgoing calls, or import an existing CSV call log from your device.</string>
+    <string name="empty_exports_title">No CSV exports saved yet</string>
+    <string name="empty_exports_subtitle">Configure your columns and delimiter in Export CSV to save files locally or to your Downloads folder.</string>
+    <string name="cd_hero_banner">Abstract soundwave and structured call ledger illustration</string>
+    <string name="cd_empty_calls">Open call ledger notebook and CSV document illustration</string>
+    <string name="cd_dial_call">Dial phone number</string>
+    <string name="cd_edit_call">Edit call entry</string>
+    <string name="cd_delete_call">Delete call entry</string>
+    <string name="cd_preview_csv">Preview CSV contents</string>
+    <string name="cd_share_csv">Share CSV file</string>
+    <string name="cd_save_copy_csv">Save a copy to device folder</string>
+    <string name="cd_delete_export">Delete saved export</string>
+</resources>
